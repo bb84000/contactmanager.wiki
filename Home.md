@@ -1,5 +1,10 @@
-Welcome to the contactmanager wiki!
+# Contacts Manager
+[Vers la page d'accueil en Français ](https://github.com/bb84000/contactmanager/wiki/Accueil)
 
-Page d'accueil en Français
+ContactManager is a program to store and manage your contacts' informations.
+
+### Main features
+Contacts import and export: csv and vCard
+Géolocation : coordinates and location on a map.
 
 ![Contacts manager](https://raw.githubusercontent.com/bb84000/contactmanager/master/images/contactmanager_en.jpg)
