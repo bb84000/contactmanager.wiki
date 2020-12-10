@@ -10,3 +10,6 @@ Importation et exportation des contacts : csv et vCard
 Géolocalisation : coordonnées et localisation sur une carte
 
 ![Gestionnaire de contacts](https://raw.githubusercontent.com/bb84000/contactmanager/master/images/contactmanager_fr.jpg)
+
+### INSTALLATION
+[Télécharger l'archive](https://github.com/bb84000/contactmanager/raw/master/contactmanager.zip), puis extraire et exécuter InstallContactsmgr.exe, et suivre les instructions du programme d'installation.
