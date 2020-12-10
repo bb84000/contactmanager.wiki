@@ -8,3 +8,6 @@ Contacts import and export: csv and vCard
 Géolocation : coordinates and location on a map.
 
 ![Contacts manager](https://raw.githubusercontent.com/bb84000/contactmanager/master/images/contactmanager_en.jpg)
+
+### INSTALLATION
+[Download archive](https://github.com/bb84000/contactmanager/raw/master/contactmanager.zip), then extract and execute InstallContactsmgr.exe, and follow install program's instructions.
