@@ -12,5 +12,5 @@ Géolocation : coordinates and location on a map.
 ### INSTALLATION
 [Download archive](https://github.com/bb84000/contactmanager/raw/master/contactmanager.zip).
 After the download, unlock the zip file (rigth click on the file in **File Explorer**, 
-in the menu, left click on "**Properties**", check the "Unlock" case and click th "**OK**" button. 
+in the menu, left click on "**Properties**", check the "**Unlock**" case and click th "**OK**" button. 
 Then extract and execute **InstallContactsmgr.exe**, and follow install program's instructions.
